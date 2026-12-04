@@ -1,0 +1,8 @@
+{
+  "__comment": "成形后的光刻机：所有状态都映射到 normal（ClientLithoModels 的状态映射），模型在烘焙时换成按格画整机的 LithoBakedModel；这里的只是占位",
+  "variants": {
+    "normal": {
+      "model": "youranmod:litho/fallback"
+    }
+  }
+}

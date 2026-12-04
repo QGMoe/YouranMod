@@ -1,0 +1,22 @@
+{
+	"package": "moe.qingu.youran.mixin.ic2",
+	"required": true,
+	"refmap": "mixins.youranmod.refmap.json",
+	"minVersion": "0.8",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [
+		"TileEntityCannerMixin",
+		"InvSlotProcessableCannerMixin",
+		"InvSlotConsumableCannerMixin",
+		"TileEntitySolarDestillerMixin",
+		"InvSlotConsumableLiquidByListAccessor",
+		"FluidsHandlerMixin",
+		"TileEntityOreWashingMixin",
+		"TileEntityStandardMachineMixin"
+	],
+	"client": [],
+	"server": [],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
